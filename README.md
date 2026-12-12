@@ -1,52 +1,63 @@
-👋 Hey, I'm Boda!
+# 👋 Hey, I'm Boda (Abdallah Elhagrasy)
 
-🐍 Python Learner | 🤖 Aspiring AI Engineer
+🐍 Python Developer | 📊 Data Analysis | 🤖 Aspiring AI Engineer
 
-Welcome to my GitHub profile! 🚀
+I'm a Python developer passionate about programming, data, and artificial intelligence.
 
-I'm a programming enthusiast who has completed a Python programming course and continues to improve my coding skills through practice and projects.
+Currently, I'm expanding my knowledge in Data Analysis and Data Science while building practical projects to strengthen my programming and problem-solving skills.
 
-My goal is to become an AI Engineer and explore Artificial Intelligence, Machine Learning, and Data Science.
+My long-term goal is to pursue a career in Artificial Intelligence and Machine Learning.
 
-🧑‍💻 About Me
+---
 
-- 🐍 Completed a Python programming course.
-- 💻 Practicing Python and improving my problem-solving skills.
-- 🤖 Working toward a career in Artificial Intelligence.
-- 📊 Interested in Machine Learning and Data Science.
-- 🛠️ Building projects to turn my knowledge into practical experience.
-- 📚 Always learning, experimenting, and improving.
+### 🧑‍💻 About Me
 
-🛠️ Technologies & Tools
+- 🐍 Python developer with a foundation in OOP.
+- 📊 Currently learning Data Analysis.
+- 🧮 Exploring NumPy, Pandas, and data visualization.
+- 🤖 Interested in Artificial Intelligence, Machine Learning, and Data Science.
+- 🛠️ Learning through hands-on projects and practical experience.
+- 🚀 Focused on continuous growth and improvement.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark" alt="Technologies and tools" />
-</p>🎯 My AI Learning Roadmap
+---
 
-- [x] Complete a Python programming course
-- [x] Learn programming fundamentals
-- [x] Practice Python through projects
-- [ ] Improve problem-solving skills
-- [ ] Learn NumPy and Pandas
-- [ ] Study Mathematics for Machine Learning
-- [ ] Learn Data Analysis
-- [ ] Study Machine Learning
-- [ ] Explore Deep Learning
-- [ ] Build AI projects
+### 🛠️ Technologies & Tools
 
-📊 GitHub Statistics
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,sqlite,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,sqlite,git,github,vscode\&theme=dark)" />
+\</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bodaelhagrasy&show_icons=true&theme=tokyonight&hide_border=true" alt="Boda's GitHub statistics" />
-</p><p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bodaelhagrasy&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+---
 
-</p>📫 Connect With Me
+### 📚 Currently Learning
 
-- 🐙 GitHub: "@bodaelhagrasy" (https://github.com/bodaelhagrasy)
+- Data Analysis
+- NumPy & Pandas
+- Statistics & Probability
+- Data Visualization
+- Machine Learning Fundamentals
 
-<p align="center">
-  <i>"Every expert was once a beginner. Keep learning, keep building, and never stop growing!"</i>
-</p><p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
+---
+
+### 📊 GitHub Stats
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=bodaelhagrasy&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=bodaelhagrasy\&show_icons=true\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=bodaelhagrasy&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=bodaelhagrasy\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+### 📫 Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://github.com/bodaelhagrasy](https://github.com/bodaelhagrasy)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>Learning by building. Growing through challenges.\</i>
+\</p>
+
