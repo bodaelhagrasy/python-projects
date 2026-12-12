@@ -1,35 +1,35 @@
 # 👋 Hey, I'm Boda (Abdallah Elhagrasy)
 
-🐍 Python Developer | 📊 Data Analysis | 🤖 Aspiring AI Engineer
+### 🐍 Python Developer | 📊 Data Analysis | 🤖 Aspiring AI Engineer
 
-I'm a Python developer passionate about programming, data, and artificial intelligence.
+I'm a Python developer passionate about programming, data analysis, and artificial intelligence.
 
-Currently, I'm expanding my knowledge in Data Analysis and Data Science while building practical projects to strengthen my programming and problem-solving skills.
+Currently, I'm expanding my knowledge in Data Analysis and Data Science while building practical projects to improve my programming and problem-solving skills.
 
 My long-term goal is to pursue a career in Artificial Intelligence and Machine Learning.
 
 ---
 
-### 🧑‍💻 About Me
+## 🧑‍💻 About Me
 
-- 🐍 Python developer with a foundation in OOP.
+- 🐍 Python Developer with a foundation in Object-Oriented Programming (OOP).
 - 📊 Currently learning Data Analysis.
-- 🧮 Exploring NumPy, Pandas, and data visualization.
+- 🧮 Exploring NumPy, Pandas, and Data Visualization.
 - 🤖 Interested in Artificial Intelligence, Machine Learning, and Data Science.
-- 🛠️ Learning through hands-on projects and practical experience.
-- 🚀 Focused on continuous growth and improvement.
+- 🛠️ Building practical projects to apply my knowledge.
+- 🚀 Focused on continuous learning and improvement.
 
 ---
 
-### 🛠️ Technologies & Tools
+## 🛠️ Technologies & Tools
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,sqlite,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,sqlite,git,github,vscode\&theme=dark)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,sqlite,git,github,vscode&theme=dark" />
+</p>
 
 ---
 
-### 📚 Currently Learning
+## 📚 Currently Learning
 
 - Data Analysis
 - NumPy & Pandas
@@ -39,25 +39,33 @@ My long-term goal is to pursue a career in Artificial Intelligence and Machine L
 
 ---
 
-### 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=bodaelhagrasy&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=bodaelhagrasy\&show_icons=true\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=bodaelhagrasy&show_icons=true&theme=tokyonight&hide_border=false&count_private=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bodaelhagrasy&layout=compact&theme=tokyonight&hide_border=false" height="180" />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=bodaelhagrasy&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=bodaelhagrasy\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
-
----
-
-### 📫 Connect With Me
-
-\<p align="left">
-&#x20; \<a href="[https://github.com/bodaelhagrasy](https://github.com/bodaelhagrasy)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=bodaelhagrasy&theme=tokyonight&hide_border=false" height="180" />
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Learning by building. Growing through challenges.\</i>
-\</p>
+## 📫 Connect With Me
 
+<p align="left">
+  <a href="https://github.com/bodaelhagrasy">
+    <img src="https://img.shields.io/badge/GitHub-bodaelhagrasy-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Learning by building. Growing through challenges.</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
